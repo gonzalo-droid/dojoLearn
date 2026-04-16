@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             content {
@@ -24,4 +25,15 @@ dependencyResolutionManagement {
 
 rootProject.name = "dojoLearn"
 include(":app")
- 
+include(":core:network")
+include(":core:database")
+include(":core:datastore")
+include(":core:ui")
+include(":core:common")
+include(":feature:auth")
+include(":feature:dashboard")
+include(":feature:course")
+include(":feature:profile")
+include(":feature:quiz")
+include(":feature:forum")
+include(":feature:certificate")
