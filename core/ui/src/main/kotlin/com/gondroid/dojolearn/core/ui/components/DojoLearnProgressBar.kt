@@ -25,8 +25,8 @@ import com.gondroid.dojolearn.core.ui.theme.DojoLearnTheme
 @Composable
 fun DojoLearnProgressBar(
     percent: Float,
+    color: Color = DojoLearnColors.Accent,
     modifier: Modifier = Modifier,
-    color: Color = DojoLearnColors.Accent
 ) {
     val animatedPercent by animateFloatAsState(
         targetValue = percent.coerceIn(0f, 1f),

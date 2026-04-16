@@ -23,8 +23,8 @@ fun GlowOrb(
     size: Dp,
     offsetX: Dp,
     offsetY: Dp,
+    alpha: Float = 0.08f,
     modifier: Modifier = Modifier,
-    alpha: Float = 0.08f
 ) {
     Box(
         modifier = modifier
