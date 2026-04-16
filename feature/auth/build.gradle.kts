@@ -6,11 +6,16 @@ plugins {
 
 android {
     namespace = "com.gondroid.dojolearn.feature.auth"
+
+    buildFeatures {
+        buildConfig = true
+    }
 }
 
 dependencies {
     implementation(project(":core:network"))
     implementation(project(":core:datastore"))
+    implementation(project(":core:ui"))
 
     implementation(libs.navigation.compose)
     implementation(libs.hilt.navigation.compose)

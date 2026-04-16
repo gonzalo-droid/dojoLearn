@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.gondroid.dojolearn.feature.auth.presentation.login.LoginViewModel
