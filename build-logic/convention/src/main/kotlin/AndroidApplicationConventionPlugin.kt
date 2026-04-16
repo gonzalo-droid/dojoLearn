@@ -13,7 +13,6 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
         with(target) {
             with(pluginManager) {
                 apply("com.android.application")
-                apply("org.jetbrains.kotlin.android")
                 apply("org.jetbrains.kotlin.plugin.compose")
             }
             extensions.configure<ApplicationExtension> {
@@ -31,9 +30,11 @@ class AndroidApplicationConventionPlugin : Plugin<Project> {
                     compose = true
                 }
             }
-            extensions.configure<KotlinAndroidProjectExtension> {
-                compilerOptions {
-                    jvmTarget.set(JvmTarget.JVM_11)
+            pluginManager.withPlugin("org.jetbrains.kotlin.android") {
+                extensions.configure<KotlinAndroidProjectExtension> {
+                    compilerOptions {
+                        jvmTarget.set(JvmTarget.JVM_11)
+                    }
                 }
             }
             val libs = extensions
