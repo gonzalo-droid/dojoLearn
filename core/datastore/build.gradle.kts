@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.convention.android.library)
+    alias(libs.plugins.convention.android.hilt)
 }
 
 android {
@@ -8,4 +9,5 @@ android {
 
 dependencies {
     implementation(libs.datastore.preferences)
+    implementation(libs.security.crypto)
 }
