@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "data": {
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxMDEsImVtYWlsIjoiZ29uemFsby50ZXN0QGxtcy5jb20iLCJyb2xlIjoic3R1ZGVudCIsImlhdCI6MTcxNjAwMDAwMH0.fake_signature_for_testing",
+    "expired_at": "2026-07-16T23:59:59.000Z"
+  },
+  "message": "Login exitoso"
+}

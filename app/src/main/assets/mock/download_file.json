@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "data": {
+    "file": "base64_content_placeholder",
+    "filename": "guia_kotlin_avanzado.pdf",
+    "file_url": "https://example-cdn.com/files/guia_kotlin_avanzado.pdf?token=temp_token_abc&expires=1718400000"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "data": {
+    "id": 101,
+    "first_name": "Carlos",
+    "last_name": "Mendoza",
+    "second_last_name": "Rivera",
+    "name": "Carlos Mendoza Rivera",
+    "email": "carlos.mendoza@test.com",
+    "phone": "987654321",
+    "phone_code": "+51",
+    "document_type": "DNI",
+    "document_number": "72345678",
+    "gender": "male",
+    "date_of_birth": "1995-03-15",
+    "address": "Av. Javier Prado 1234, San Isidro",
+    "country_id": 173,
+    "country": {
+      "id": 173,
+      "name": "Perú",
+      "code": "PE"
+    },
+    "avatar": "https://picsum.photos/id/64/200/200",
+    "role": "student",
+    "plan": {
+      "id": 2,
+      "name": "Pro",
+      "slug": "pro",
+      "features": ["quizzes", "forums", "certificates"]
+    },
+    "permissions": ["view_courses", "take_quizzes", "view_forums", "download_certificates"],
+    "suspended_at": null
+  }
+}

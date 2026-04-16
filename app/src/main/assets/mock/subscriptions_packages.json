@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 600,
+      "user_id": 101,
+      "course_id": 0,
+      "group_id": null,
+      "status": "active",
+      "type": "subscription",
+      "classification": "learning_package",
+      "is_finished": false,
+      "has_certificate": false,
+      "has_degree": false,
+      "has_record": false,
+      "purchased_certificate": false,
+      "purchased_record": false,
+      "amount": 0,
+      "time_session": 0,
+      "rating": null,
+      "registered_at": "2026-01-01T10:00:00.000Z",
+      "registered_by": 1,
+      "last_connection_at": null,
+      "billing": null,
+      "billing_id": null,
+      "next_payment_date": null,
+      "suspended_at": null,
+      "suspended_by": null,
+      "suspended_reason": null,
+      "learning_package_id": 1,
+      "learning_package": {
+        "id": 1,
+        "title": "Pack Full-Stack Developer",
+        "description": "Paquete completo: Android + Backend + UX",
+        "image_url": "https://picsum.photos/id/20/800/400",
+        "courses_count": 3,
+        "items": [
+          { "course_id": 10, "title": "Desarrollo Android con Kotlin", "order": 1 },
+          { "course_id": 20, "title": "UX/UI Design Fundamentals", "order": 2 },
+          { "course_id": 30, "title": "Data Science con Python", "order": 3 }
+        ]
+      },
+      "course": null,
+      "group": null,
+      "user": null
+    }
+  ],
+  "meta": {
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 10,
+    "total": 1
+  }
+}

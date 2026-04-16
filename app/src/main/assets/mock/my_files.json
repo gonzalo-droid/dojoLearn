@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1001,
+      "name": "Guía de Kotlin Avanzado",
+      "type": "material",
+      "code": "MAT-001",
+      "hash": "abc123def456",
+      "bucket": "materials",
+      "course_id": 10,
+      "user_id": 101,
+      "number": "001",
+      "year": 2026,
+      "data": {
+        "filename": "guia_kotlin_avanzado.pdf",
+        "size": "2.4 MB",
+        "mime_type": "application/pdf",
+        "pages": 45
+      }
+    },
+    {
+      "id": 1002,
+      "name": "Ejercicios Módulo 1",
+      "type": "material",
+      "code": "MAT-002",
+      "hash": "xyz789ghi012",
+      "bucket": "materials",
+      "course_id": 10,
+      "user_id": 101,
+      "number": "002",
+      "year": 2026,
+      "data": {
+        "filename": "ejercicios_modulo_1.pdf",
+        "size": "1.1 MB",
+        "mime_type": "application/pdf",
+        "pages": 20
+      }
+    },
+    {
+      "id": 1003,
+      "name": "Slides - Clean Architecture",
+      "type": "material",
+      "code": "MAT-003",
+      "hash": "qwe345rty678",
+      "bucket": "materials",
+      "course_id": 10,
+      "user_id": 101,
+      "number": "003",
+      "year": 2026,
+      "data": {
+        "filename": "clean_architecture_slides.pptx",
+        "size": "5.8 MB",
+        "mime_type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+        "pages": 32
+      }
+    }
+  ]
+}

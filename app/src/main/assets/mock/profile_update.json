@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "data": {
+    "id": 101,
+    "first_name": "Carlos",
+    "last_name": "Mendoza",
+    "second_last_name": "Rivera",
+    "name": "Carlos Mendoza Rivera",
+    "email": "carlos.mendoza@test.com",
+    "phone": "999888777",
+    "phone_code": "+51",
+    "document_type": "DNI",
+    "document_number": "72345678",
+    "gender": "male",
+    "date_of_birth": "1995-03-15",
+    "address": "Av. Javier Prado 1234, San Isidro",
+    "country_id": 173,
+    "avatar": "https://picsum.photos/id/64/200/200",
+    "role": "student",
+    "plan": null,
+    "permissions": [],
+    "suspended_at": null
+  },
+  "message": "Perfil actualizado correctamente"
+}

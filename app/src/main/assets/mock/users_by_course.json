@@ -1,0 +1,73 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 101,
+      "first_name": "Carlos",
+      "last_name": "Mendoza",
+      "second_last_name": "Rivera",
+      "name": "Carlos Mendoza Rivera",
+      "email": "carlos.mendoza@test.com",
+      "avatar": "https://picsum.photos/id/64/200/200",
+      "role": "student",
+      "phone": "",
+      "phone_code": "",
+      "document_type": "",
+      "document_number": "",
+      "gender": "",
+      "date_of_birth": "",
+      "address": ""
+    },
+    {
+      "id": 102,
+      "first_name": "Pedro",
+      "last_name": "Sánchez",
+      "second_last_name": "",
+      "name": "Pedro Sánchez",
+      "email": "pedro@test.com",
+      "avatar": null,
+      "role": "student",
+      "phone": "",
+      "phone_code": "",
+      "document_type": "",
+      "document_number": "",
+      "gender": "",
+      "date_of_birth": "",
+      "address": ""
+    },
+    {
+      "id": 103,
+      "first_name": "María",
+      "last_name": "López",
+      "second_last_name": "Fernández",
+      "name": "María López Fernández",
+      "email": "maria@test.com",
+      "avatar": "https://picsum.photos/id/68/100/100",
+      "role": "student",
+      "phone": "",
+      "phone_code": "",
+      "document_type": "",
+      "document_number": "",
+      "gender": "",
+      "date_of_birth": "",
+      "address": ""
+    },
+    {
+      "id": 50,
+      "first_name": "Ana",
+      "last_name": "García",
+      "second_last_name": "López",
+      "name": "Ana García López",
+      "email": "ana.garcia@lms.com",
+      "avatar": "https://picsum.photos/id/65/100/100",
+      "role": "teacher",
+      "phone": "",
+      "phone_code": "",
+      "document_type": "",
+      "document_number": "",
+      "gender": "",
+      "date_of_birth": "",
+      "address": ""
+    }
+  ]
+}

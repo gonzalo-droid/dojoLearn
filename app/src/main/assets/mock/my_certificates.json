@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "data": {
+    "id": 2001,
+    "name": "Certificado - Fundamentos de Kotlin",
+    "type": "certificate",
+    "code": "CERT-KT100-2025",
+    "hash": "cert_hash_abc123",
+    "bucket": "certificates",
+    "course_id": 5,
+    "user_id": 101,
+    "number": "CERT-2025-0042",
+    "year": 2025,
+    "data": {
+      "filename": "certificado_fundamentos_kotlin.pdf",
+      "size": "850 KB",
+      "mime_type": "application/pdf",
+      "pages": 1
+    }
+  }
+}

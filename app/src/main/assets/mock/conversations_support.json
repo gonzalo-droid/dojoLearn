@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 400,
+      "uuid": "conv-support-001",
+      "course_id": null,
+      "is_broadcast": false,
+      "can_by_reply": true,
+      "reply_to_author": false,
+      "to_support": true,
+      "createdBy": {
+        "id": 101,
+        "first_name": "Carlos",
+        "last_name": "Mendoza",
+        "second_last_name": "Rivera",
+        "name": "Carlos Mendoza Rivera",
+        "email": "carlos.mendoza@test.com",
+        "avatar": "https://picsum.photos/id/64/200/200",
+        "role": "student",
+        "phone": "",
+        "phone_code": "",
+        "document_type": "",
+        "document_number": "",
+        "gender": "",
+        "date_of_birth": "",
+        "address": ""
+      },
+      "firstMessage": {
+        "id": 5001,
+        "uuid": "msg-support-001",
+        "subject": "Problema con acceso al curso",
+        "content": "No puedo acceder al módulo 3 del curso de Android. Me aparece un error 403.",
+        "type": "text",
+        "classification": "support",
+        "status": "sent",
+        "published_at": "2026-04-12T11:00:00.000Z",
+        "user_ids": [],
+        "send_by": {
+          "id": 101,
+          "name": "Carlos Mendoza Rivera",
+          "avatar": "https://picsum.photos/id/64/200/200",
+          "role": "student"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 10,
+    "total": 1
+  }
+}

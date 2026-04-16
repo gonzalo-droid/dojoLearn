@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 301,
+      "uuid": "conv-uuid-001",
+      "course_id": 10,
+      "is_broadcast": false,
+      "can_by_reply": true,
+      "reply_to_author": false,
+      "to_support": false,
+      "createdBy": {
+        "id": 50,
+        "first_name": "Ana",
+        "last_name": "García",
+        "second_last_name": "López",
+        "name": "Ana García López",
+        "email": "ana.garcia@lms.com",
+        "avatar": "https://picsum.photos/id/65/100/100",
+        "role": "teacher",
+        "phone": "",
+        "phone_code": "",
+        "document_type": "",
+        "document_number": "",
+        "gender": "",
+        "date_of_birth": "",
+        "address": ""
+      },
+      "firstMessage": {
+        "id": 4001,
+        "uuid": "msg-uuid-001",
+        "subject": "Bienvenidos al curso de Android",
+        "content": "¡Hola a todos! Les doy la bienvenida al curso de Desarrollo Android con Kotlin. En este espacio pueden hacer preguntas sobre el contenido del curso.",
+        "type": "text",
+        "classification": "general",
+        "status": "sent",
+        "published_at": "2026-03-01T10:00:00.000Z",
+        "user_ids": [],
+        "send_by": {
+          "id": 50,
+          "name": "Ana García López",
+          "avatar": "https://picsum.photos/id/65/100/100",
+          "role": "teacher"
+        }
+      }
+    },
+    {
+      "id": 302,
+      "uuid": "conv-uuid-002",
+      "course_id": 10,
+      "is_broadcast": false,
+      "can_by_reply": true,
+      "reply_to_author": false,
+      "to_support": false,
+      "createdBy": {
+        "id": 102,
+        "first_name": "Pedro",
+        "last_name": "Sánchez",
+        "second_last_name": "",
+        "name": "Pedro Sánchez",
+        "email": "pedro@test.com",
+        "avatar": null,
+        "role": "student",
+        "phone": "",
+        "phone_code": "",
+        "document_type": "",
+        "document_number": "",
+        "gender": "",
+        "date_of_birth": "",
+        "address": ""
+      },
+      "firstMessage": {
+        "id": 4010,
+        "uuid": "msg-uuid-010",
+        "subject": "Duda sobre coroutines",
+        "content": "Hola, tengo una duda sobre el uso de viewModelScope.launch vs lifecycleScope.launch. ¿Cuándo debo usar cada uno?",
+        "type": "text",
+        "classification": "question",
+        "status": "sent",
+        "published_at": "2026-04-10T14:30:00.000Z",
+        "user_ids": [],
+        "send_by": {
+          "id": 102,
+          "name": "Pedro Sánchez",
+          "avatar": null,
+          "role": "student"
+        }
+      }
+    },
+    {
+      "id": 303,
+      "uuid": "conv-uuid-003",
+      "course_id": 10,
+      "is_broadcast": true,
+      "can_by_reply": false,
+      "reply_to_author": true,
+      "to_support": false,
+      "createdBy": {
+        "id": 50,
+        "first_name": "Ana",
+        "last_name": "García",
+        "second_last_name": "López",
+        "name": "Ana García López",
+        "email": "ana.garcia@lms.com",
+        "avatar": "https://picsum.photos/id/65/100/100",
+        "role": "teacher",
+        "phone": "",
+        "phone_code": "",
+        "document_type": "",
+        "document_number": "",
+        "gender": "",
+        "date_of_birth": "",
+        "address": ""
+      },
+      "firstMessage": {
+        "id": 4020,
+        "uuid": "msg-uuid-020",
+        "subject": "Aviso: Clase en vivo reprogramada",
+        "content": "La clase en vivo del jueves 17 de abril se reprograma para el viernes 18 a las 7pm. Disculpen las molestias.",
+        "type": "text",
+        "classification": "announcement",
+        "status": "sent",
+        "published_at": "2026-04-14T09:00:00.000Z",
+        "user_ids": [],
+        "send_by": {
+          "id": 50,
+          "name": "Ana García López",
+          "avatar": "https://picsum.photos/id/65/100/100",
+          "role": "teacher"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 10,
+    "total": 3
+  }
+}

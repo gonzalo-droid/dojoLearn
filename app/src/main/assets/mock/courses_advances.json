@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "data": [
+    { "course_id": 10, "percentage": "65.5" },
+    { "course_id": 20, "percentage": "42.0" },
+    { "course_id": 30, "percentage": "18.3" },
+    { "course_id": 5, "percentage": "100.0" }
+  ]
+}

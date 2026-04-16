@@ -1,0 +1,112 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 4010,
+      "uuid": "msg-uuid-010",
+      "subject": "Duda sobre coroutines",
+      "content": "Hola, tengo una duda sobre el uso de viewModelScope.launch vs lifecycleScope.launch. ¿Cuándo debo usar cada uno?",
+      "type": "text",
+      "classification": "question",
+      "status": "sent",
+      "published_at": "2026-04-10T14:30:00.000Z",
+      "user_ids": ["101", "50", "102", "103"],
+      "send_by": {
+        "id": 102,
+        "first_name": "Pedro",
+        "last_name": "Sánchez",
+        "second_last_name": "",
+        "name": "Pedro Sánchez",
+        "email": "pedro@test.com",
+        "avatar": null,
+        "role": "student",
+        "phone": "",
+        "phone_code": "",
+        "document_type": "",
+        "document_number": "",
+        "gender": "",
+        "date_of_birth": "",
+        "address": ""
+      }
+    },
+    {
+      "id": 4011,
+      "uuid": "msg-uuid-011",
+      "subject": null,
+      "content": "Buena pregunta Pedro. viewModelScope está vinculado al ciclo de vida del ViewModel — se cancela cuando el ViewModel se destruye. lifecycleScope está vinculado al lifecycle del Fragment/Activity. En general, usa viewModelScope para operaciones de datos y lifecycleScope para cosas de UI.",
+      "type": "text",
+      "classification": "answer",
+      "status": "sent",
+      "published_at": "2026-04-10T15:10:00.000Z",
+      "user_ids": ["101", "50", "102", "103"],
+      "send_by": {
+        "id": 50,
+        "first_name": "Ana",
+        "last_name": "García",
+        "second_last_name": "López",
+        "name": "Ana García López",
+        "email": "ana.garcia@lms.com",
+        "avatar": "https://picsum.photos/id/65/100/100",
+        "role": "teacher",
+        "phone": "",
+        "phone_code": "",
+        "document_type": "",
+        "document_number": "",
+        "gender": "",
+        "date_of_birth": "",
+        "address": ""
+      }
+    },
+    {
+      "id": 4012,
+      "uuid": "msg-uuid-012",
+      "subject": null,
+      "content": "Gracias profesora! Y si uso Compose, ¿hay algún scope específico para composables?",
+      "type": "text",
+      "classification": "reply",
+      "status": "sent",
+      "published_at": "2026-04-10T15:25:00.000Z",
+      "user_ids": ["101", "50", "102", "103"],
+      "send_by": {
+        "id": 102,
+        "name": "Pedro Sánchez",
+        "avatar": null,
+        "role": "student"
+      }
+    },
+    {
+      "id": 4013,
+      "uuid": "msg-uuid-013",
+      "subject": null,
+      "content": "Sí, en Compose tienes rememberCoroutineScope() que te da un scope vinculado a la composición. Se cancela cuando el composable sale del árbol.",
+      "type": "text",
+      "classification": "answer",
+      "status": "sent",
+      "published_at": "2026-04-10T16:00:00.000Z",
+      "user_ids": ["101", "50", "102", "103"],
+      "send_by": {
+        "id": 50,
+        "name": "Ana García López",
+        "avatar": "https://picsum.photos/id/65/100/100",
+        "role": "teacher"
+      }
+    },
+    {
+      "id": 4014,
+      "uuid": "msg-uuid-014",
+      "subject": null,
+      "content": "Yo también tenía esa duda. Muy útil la explicación, gracias!",
+      "type": "text",
+      "classification": "reply",
+      "status": "sent",
+      "published_at": "2026-04-10T17:30:00.000Z",
+      "user_ids": ["101", "50", "102", "103"],
+      "send_by": {
+        "id": 103,
+        "name": "María López Fernández",
+        "avatar": "https://picsum.photos/id/68/100/100",
+        "role": "student"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "data": {
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxMDEsInByb3ZpZGVyIjoiZ29vZ2xlIiwiaWF0IjoxNzE2MDAwMDAwfQ.fake_google_signature",
+    "expired_at": "2026-07-16T23:59:59.000Z"
+  },
+  "message": "Login con Google exitoso"
+}
