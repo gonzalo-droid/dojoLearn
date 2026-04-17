@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "course_id": 10,
+    "title": "Evaluación: Fundamentos de Kotlin",
+    "description": "Prueba tus conocimientos sobre variables, funciones y clases en Kotlin",
+    "duration_seconds": 300,
+    "questions": [
+      {
+        "id": 1,
+        "text": "¿Cuál es la palabra clave para declarar una variable inmutable en Kotlin?",
+        "order": 1,
+        "options": [
+          {"id": 1, "text": "var"},
+          {"id": 2, "text": "val"},
+          {"id": 3, "text": "let"},
+          {"id": 4, "text": "const"}
+        ]
+      },
+      {
+        "id": 2,
+        "text": "¿Qué función se usa para lanzar una coroutine en un scope?",
+        "order": 2,
+        "options": [
+          {"id": 5, "text": "async"},
+          {"id": 6, "text": "launch"},
+          {"id": 7, "text": "run"},
+          {"id": 8, "text": "start"}
+        ]
+      },
+      {
+        "id": 3,
+        "text": "¿Cuál es el operador de acceso seguro en Kotlin?",
+        "order": 3,
+        "options": [
+          {"id": 9, "text": "!!"},
+          {"id": 10, "text": "?."},
+          {"id": 11, "text": "?:"},
+          {"id": 12, "text": "->"}
+        ]
+      },
+      {
+        "id": 4,
+        "text": "¿Qué palabra clave se usa para una clase que no puede ser instanciada directamente?",
+        "order": 4,
+        "options": [
+          {"id": 13, "text": "abstract"},
+          {"id": 14, "text": "sealed"},
+          {"id": 15, "text": "interface"},
+          {"id": 16, "text": "open"}
+        ]
+      },
+      {
+        "id": 5,
+        "text": "¿Cuál es la forma correcta de declarar una data class en Kotlin?",
+        "order": 5,
+        "options": [
+          {"id": 17, "text": "class Data(val x: Int)"},
+          {"id": 18, "text": "data class Data(val x: Int)"},
+          {"id": 19, "text": "struct Data { val x: Int }"},
+          {"id": 20, "text": "record Data(val x: Int)"}
+        ]
+      }
+    ]
+  }
+}

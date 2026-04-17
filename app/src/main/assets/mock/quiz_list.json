@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "course_id": 10,
+      "title": "Evaluación: Fundamentos de Kotlin",
+      "description": "Prueba tus conocimientos sobre variables, funciones y clases en Kotlin",
+      "questions_count": 5,
+      "duration_seconds": 300,
+      "status": "pending",
+      "previous_score": null
+    },
+    {
+      "id": 2,
+      "course_id": 10,
+      "title": "Evaluación: Jetpack Compose",
+      "description": "Evalúa tu comprensión de Compose y manejo de estado",
+      "questions_count": 5,
+      "duration_seconds": 300,
+      "status": "completed",
+      "previous_score": 80.0
+    }
+  ]
+}

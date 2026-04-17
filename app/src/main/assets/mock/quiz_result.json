@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "data": {
+    "quiz_id": 1,
+    "score": 80.0,
+    "total_questions": 5,
+    "correct_answers": 4,
+    "answers": [
+      {"question_id": 1, "question_text": "¿Cuál es la palabra clave para declarar una variable inmutable en Kotlin?", "selected_option_id": 2, "correct_option_id": 2, "is_correct": true},
+      {"question_id": 2, "question_text": "¿Qué función se usa para lanzar una coroutine en un scope?", "selected_option_id": 6, "correct_option_id": 6, "is_correct": true},
+      {"question_id": 3, "question_text": "¿Cuál es el operador de acceso seguro en Kotlin?", "selected_option_id": 9, "correct_option_id": 10, "is_correct": false},
+      {"question_id": 4, "question_text": "¿Qué palabra clave se usa para una clase que no puede ser instanciada directamente?", "selected_option_id": 13, "correct_option_id": 13, "is_correct": true},
+      {"question_id": 5, "question_text": "¿Cuál es la forma correcta de declarar una data class en Kotlin?", "selected_option_id": 18, "correct_option_id": 18, "is_correct": true}
+    ]
+  }
+}

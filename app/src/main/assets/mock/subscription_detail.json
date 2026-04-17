@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "data": {
+    "id": 501,
+    "course_id": 10,
+    "status": "active",
+    "course": {
+      "id": 10,
+      "title": "Desarrollo Android con Kotlin",
+      "description_short": "Aprende a crear apps Android profesionales usando Kotlin y Jetpack Compose",
+      "description_large": "<p>Curso completo de desarrollo Android moderno. Cubrimos desde los fundamentos de Kotlin hasta arquitecturas avanzadas con Clean Architecture, Hilt, y Jetpack Compose.</p>",
+      "main_image": { "url": "https://picsum.photos/id/0/800/400", "thumbnail": "https://picsum.photos/id/0/400/200" },
+      "category": { "id": 3, "name": "Tecnología" },
+      "lessons_count": 24,
+      "students_count": 156,
+      "duration": "4 meses",
+      "modality": "virtual",
+      "methodology": "Clases en vivo + material asíncrono",
+      "rating_average": 4.2,
+      "rating_count": 89,
+      "groups": [
+        {
+          "id": 1,
+          "name": "Grupo A - Marzo 2026",
+          "start_date": "2026-03-01",
+          "end_date": "2026-06-30",
+          "teachers": [
+            { "id": 50, "name": "Ana García López", "avatar": "https://picsum.photos/id/65/100/100", "role": "teacher" }
+          ]
+        }
+      ],
+      "benefits": "<ul><li>Acceso de por vida al material</li><li>Certificado digital</li><li>Soporte en foros</li></ul>",
+      "syllabus_link": "https://example.com/syllabus/and-101.pdf"
+    }
+  }
+}

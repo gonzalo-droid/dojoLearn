@@ -1,15 +1,67 @@
+# ========================
+# Android / Gradle
+# ========================
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+.gradle/
 local.properties
+*.ap_
+*.dex
+
+# Build outputs (all modules)
+/build/
+app/build/
+build-logic/convention/build/
+core/*/build/
+feature/*/build/
+
+# Captures & profiling
+/captures/
+
+# Native builds
+.externalNativeBuild/
+.cxx/
+
+# Keystore / signing
+*.jks
+*.keystore
+keystore.properties
+release/
+
+# ========================
+# Android Studio / IntelliJ
+# ========================
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/.gitignore
+*.iws
+out/
+
+# ========================
+# macOS
+# ========================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+crash_logs/
+
+# ========================
+# Kotlin / Compose
+# ========================
+kotlin-js-store/
+
+# ========================
+# Test outputs
+# ========================
+**/test-results/
+**/reports/
