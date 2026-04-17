@@ -1,2 +1,0 @@
-com.gondroid.dojolearn.feature.auth
-drawable ic_facebook

@@ -311,7 +311,7 @@ private fun StatsRow(stats: DashboardStats) {
             }
             val alpha by animateFloatAsState(
                 targetValue = if (visible) 1f else 0f,
-                animationSpec = tween(500),
+                animationSpec = tween(300),
                 label = "stat_alpha_$index",
             )
             StatCard(

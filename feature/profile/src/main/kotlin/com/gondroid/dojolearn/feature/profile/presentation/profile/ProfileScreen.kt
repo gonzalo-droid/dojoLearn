@@ -112,7 +112,6 @@ fun ProfileScreen(
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(200.dp)
                             .background(DojoLearnColors.AccentGradient),
                         contentAlignment = Alignment.Center,
                     ) {
@@ -132,8 +131,11 @@ fun ProfileScreen(
                         Column(
                             horizontalAlignment = Alignment.CenterHorizontally,
                             verticalArrangement = Arrangement.spacedBy(DojoLearnDimens.SpacingSm),
-                            modifier = Modifier.statusBarsPadding(),
+                            modifier = Modifier.statusBarsPadding().padding(
+                                vertical = DojoLearnDimens.SpacingSm,
+                            ),
                         ) {
+                            Spacer(modifier = Modifier.height(DojoLearnDimens.SpacingXxl))
                             AsyncImage(
                                 model = profile?.avatarUrl,
                                 contentDescription = null,
