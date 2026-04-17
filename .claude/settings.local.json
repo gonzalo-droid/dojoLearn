@@ -6,7 +6,27 @@
       "Bash(git commit *)",
       "Bash(./gradlew projects *)",
       "WebSearch",
-      "Bash(./gradlew assembleDebug)"
+      "Bash(./gradlew assembleDebug)",
+      "Bash(./gradlew :core:ui:dependencies --configuration releaseRuntimeClasspath)",
+      "Bash(./gradlew :core:ui:assembleRelease)",
+      "Bash(curl *)",
+      "Bash(./gradlew :core:ui:compileReleaseKotlin)",
+      "Bash(./gradlew :core:network:compileDebugKotlin)",
+      "Bash(./gradlew :core:datastore:compileDebugKotlin)",
+      "Bash(./gradlew :core:database:compileDebugKotlin)",
+      "Bash(./gradlew :feature:auth:compileDebugKotlin)",
+      "Bash(./gradlew :feature:auth:compileDebugKotlin --stacktrace)",
+      "Bash(./gradlew :feature:auth:kspDebugKotlin --info)",
+      "Bash(sed -i '' '/^import androidx\\\\.compose\\\\.foundation\\\\.layout\\\\.weight$/d' feature/course/src/main/kotlin/com/gondroid/dojolearn/feature/course/presentation/topic/TopicScreen.kt)",
+      "Bash(sed -i '' 's/import androidx\\\\.compose\\\\.material3\\\\.OutlinedButtonDefaults/import androidx.compose.material3.ButtonDefaults/' feature/course/src/main/kotlin/com/gondroid/dojolearn/feature/course/presentation/topic/TopicScreen.kt)",
+      "Bash(sed -i '' 's/OutlinedButtonDefaults\\\\.outlinedButtonColors/ButtonDefaults.outlinedButtonColors/g' feature/course/src/main/kotlin/com/gondroid/dojolearn/feature/course/presentation/topic/TopicScreen.kt)",
+      "Bash(sed -i '' '/^import androidx\\\\.compose\\\\.foundation\\\\.layout\\\\.weight$/d' feature/quiz/src/main/kotlin/com/gondroid/dojolearn/feature/quiz/presentation/quiz/QuizInstructionsScreen.kt)",
+      "Bash(sed -i '' '/^import androidx\\\\.compose\\\\.foundation\\\\.layout\\\\.weight$/d' feature/quiz/src/main/kotlin/com/gondroid/dojolearn/feature/quiz/presentation/quiz/QuizResultScreen.kt)",
+      "Bash(adb devices *)",
+      "Bash(./gradlew installDebug)",
+      "Bash(adb shell *)",
+      "Bash(adb logcat *)",
+      "Bash(xargs cat *)"
     ]
   }
 }

@@ -21,6 +21,7 @@ class MockInterceptor @Inject constructor(
         "POST:/auth/forgot-password" to "mock/auth_forgot_password.json",
 
         "GET:/profile" to "mock/profile_me.json",
+        "GET:/self" to "mock/profile_me.json",
         "POST:/self-update" to "mock/profile_update.json",
 
         "GET:/subscriptions?is_finished=false&classification=course&not_in_learning_package=true"
@@ -32,10 +33,12 @@ class MockInterceptor @Inject constructor(
 
         "POST:/courses-advances" to "mock/courses_advances.json",
 
+        "GET:/subscriptions/" to "mock/subscription_detail.json",
+
         "GET:/topics_preview/" to "mock/topics_preview.json",
 
         "GET:/my-files/" to "mock/my_files.json",
-        "GET:/check-available-files/" to "mock/check_available_files.json",
+        "POST:/check-available-files/" to "mock/check_available_files.json",
 
         "POST:/my-certificates/" to "mock/my_certificates.json",
 
@@ -44,23 +47,28 @@ class MockInterceptor @Inject constructor(
         "GET:/conversations?to_support=false" to "mock/conversations.json",
         "GET:/conversations?to_support=true" to "mock/conversations_support.json",
         "GET:/messages/" to "mock/messages.json",
+        "POST:/messages" to "mock/message_send.json",
         "GET:/messages-participants" to "mock/messages_participants.json",
 
         "GET:/payments" to "mock/payments.json",
 
         "GET:/users" to "mock/users_by_course.json",
+
+        "GET:/courses/10/quizzes" to "mock/quiz_list.json",
+        "GET:/quizzes/1" to "mock/quiz_detail.json",
+        "POST:/quizzes/1/submit" to "mock/quiz_result.json",
     )
 
     override fun intercept(chain: Interceptor.Chain): Response {
         val request = chain.request()
         val method = request.method
-        val path = request.url.encodedPath
+        val rawPath = request.url.encodedPath
+        val path = rawPath.removePrefix("/api/v1")
         val query = request.url.query
 
-        val key = findMockKey(method, path, query)
+        val jsonFileName = resolveJsonFile(method, path, query)
             ?: return chain.proceed(request)
 
-        val jsonFileName = mockMap[key] ?: return chain.proceed(request)
         val json = context.assets.open(jsonFileName).bufferedReader().readText()
 
         return Response.Builder()
@@ -70,6 +78,20 @@ class MockInterceptor @Inject constructor(
             .protocol(Protocol.HTTP_1_1)
             .body(json.toResponseBody("application/json".toMediaType()))
             .build()
+    }
+
+    private fun resolveJsonFile(method: String, path: String, query: String?): String? {
+        // Special case: /conversations — differentiate by to_support query param
+        if (method == "GET" && (path == "/conversations" || path.endsWith("/conversations"))) {
+            return if (query != null && query.contains("to_support=true")) {
+                mockMap["GET:/conversations?to_support=true"]
+            } else {
+                mockMap["GET:/conversations?to_support=false"]
+            }
+        }
+
+        val key = findMockKey(method, path, query) ?: return null
+        return mockMap[key]
     }
 
     private fun findMockKey(method: String, path: String, query: String?): String? {
